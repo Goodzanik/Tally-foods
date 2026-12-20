@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tallyfoods — Homepage Preview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Nunito+Sans:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                green: '#105036',
+                'green-dark': '#0B3B27',
+                orange: '#FE851C',
+                cream: '#FFF9F0',
+              },
+            },
+            fontFamily: {
+              heading: ['"Nunito Sans"', 'system-ui', 'sans-serif'],
+              sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      h1, h2, h3, h4 { font-family: 'Nunito Sans', system-ui, sans-serif; }
+      .image-fallback { background: linear-gradient(135deg, rgba(16,80,54,.10), #FFF9F0, rgba(254,133,28,.15)); }
+    </style>
+  </head>
+  <body class="bg-brand-cream text-neutral-900 font-sans antialiased">
+    <!-- Header -->
+    <header class="sticky top-0 z-40 border-b border-neutral-200/80 bg-white/95 backdrop-blur">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+        <a href="#" class="inline-flex items-center gap-2.5">
+          <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-green text-white font-bold">T</span>
+          <span class="flex flex-col leading-none">
+            <span class="font-heading text-xl font-extrabold tracking-tight text-brand-green">Tallyfoods</span>
+            <span class="text-[11px] font-medium text-neutral-600">Good Food. Great Mood.</span>
+          </span>
+        </a>
+
+        <nav class="hidden items-center gap-1 md:flex">
+          <a href="#" class="rounded-lg bg-brand-green/10 px-3 py-2 text-sm font-semibold text-brand-green">Home</a>
+          <a href="#" class="rounded-lg px-3 py-2 text-sm font-semibold text-neutral-700 hover:text-brand-green">Shop</a>
+          <a href="#" class="rounded-lg px-3 py-2 text-sm font-semibold text-neutral-700 hover:text-brand-green">About Us</a>
+          <a href="#" class="rounded-lg px-3 py-2 text-sm font-semibold text-neutral-700 hover:text-brand-green">Contact Us</a>
+        </nav>
+
+        <a href="#" class="inline-flex items-center gap-2 rounded-xl bg-brand-green px-3.5 py-2 text-sm font-semibold text-white">
+          <span>Cart</span>
+          <span class="inline-flex h-5 min-w-[20px] items-center justify-center rounded-full bg-brand-orange px-1.5 text-xs font-bold text-neutral-900">0</span>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="border-b border-neutral-200/70 bg-white">
+        <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 md:py-20">
+          <div class="space-y-6">
+            <span class="inline-block rounded-full bg-brand-orange/20 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-neutral-900">
+              Serving Ibadan Daily
+            </span>
+            <h1 class="font-heading text-4xl font-extrabold leading-tight tracking-tight text-brand-green sm:text-5xl">
+              Good Food. <span class="text-neutral-900">Great Mood.</span>
+            </h1>
+            <p class="max-w-lg text-base leading-relaxed text-neutral-700 sm:text-lg">
+              Convenient Nigerian meals, fixed swallow combos, side chops, and chilled drinks—made for busy professionals and individuals across Ibadan. Build your cart and order in seconds via WhatsApp.
+            </p>
+            <div class="flex flex-wrap gap-3">
+              <a href="#featured" class="inline-flex items-center gap-2 rounded-xl bg-brand-green px-6 py-3.5 text-sm font-bold text-white hover:bg-brand-green-dark">
+                Shop Now →
+              </a>
+              <a href="#" class="inline-flex items-center gap-2 rounded-xl border-2 border-brand-green px-6 py-3.5 text-sm font-bold text-brand-green hover:bg-brand-green/5">
+                Chat on WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+            <a href="#food" class="flex flex-col justify-between rounded-2xl bg-brand-green p-6 text-white hover:bg-brand-green-dark">
+              <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-white/15 text-brand-orange font-bold">🍲</div>
+              <div class="mt-8">
+                <h2 class="font-heading text-2xl font-bold">Food</h2>
+                <p class="mt-1 text-sm text-white/80">Swallow combos, side chops &amp; breakfast specials.</p>
+                <span class="mt-4 inline-block text-sm font-bold text-brand-orange">Browse Food →</span>
+              </div>
+            </a>
+
+            <a href="#drinks" class="flex flex-col justify-between rounded-2xl border border-neutral-200 bg-brand-cream p-6 text-neutral-900 hover:border-brand-green/40">
+              <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-orange/25 text-brand-green font-bold">🥤</div>
+              <div class="mt-8">
+                <h2 class="font-heading text-2xl font-bold text-brand-green">Drinks</h2>
+                <p class="mt-1 text-sm text-neutral-700">Chilled yoghurts, carbonated drinks &amp; water.</p>
+                <span class="mt-4 inline-block text-sm font-bold text-brand-green">Browse Drinks →</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Favorites -->
+      <section id="featured" class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+        <div class="mb-8 flex items-end justify-between">
+          <div>
+            <h2 class="font-heading text-2xl font-extrabold text-brand-green sm:text-3xl">Featured Favorites</h2>
+            <p class="mt-1 text-sm text-neutral-600">Customer top picks available daily.</p>
+          </div>
+          <a href="#" class="text-sm font-bold text-brand-green hover:underline">View all →</a>
+        </div>
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4" id="featured-grid"></div>
+      </section>
+
+      <!-- Food Preview -->
+      <section id="food" class="border-y border-neutral-200/70 bg-white">
+        <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+          <div class="mb-8 flex items-end justify-between">
+            <div>
+              <h2 class="font-heading text-2xl font-extrabold text-brand-green sm:text-3xl">Fresh Food &amp; Combos</h2>
+              <p class="mt-1 text-sm text-neutral-600">Swallow combos, side chops, and hearty meals ready daily.</p>
+            </div>
+            <a href="#" class="text-sm font-bold text-brand-green hover:underline">All Food →</a>
+          </div>
+          <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4" id="food-grid"></div>
+        </div>
+      </section>
+
+      <!-- Drinks Preview -->
+      <section id="drinks" class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+        <div class="mb-8 flex items-end justify-between">
+          <div>
+            <h2 class="font-heading text-2xl font-extrabold text-brand-green sm:text-3xl">Chilled Drinks</h2>
+            <p class="mt-1 text-sm text-neutral-600">Pair your meal with yoghurt drinks, sodas, or cold water.</p>
+          </div>
+          <a href="#" class="text-sm font-bold text-brand-green hover:underline">All Drinks →</a>
+        </div>
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4" id="drinks-grid"></div>
+      </section>
+
+      <!-- Why Choose Tallyfoods -->
+      <section class="border-y border-neutral-200/70 bg-white">
+        <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+          <div class="mx-auto max-w-2xl text-center">
+            <h2 class="font-heading text-2xl font-extrabold text-brand-green sm:text-3xl">Why Choose Tallyfoods?</h2>
+            <p class="mt-2 text-sm text-neutral-600 sm:text-base">Built around speed, freshness, and convenience for Ibadan residents.</p>
+          </div>
+          <div class="mt-10 grid gap-6 md:grid-cols-3">
+            <div class="rounded-2xl border border-neutral-200/80 bg-brand-cream p-6">
+              <h3 class="font-heading text-lg font-bold">Available Daily</h3>
+              <p class="mt-2 text-sm text-neutral-700">All food combos, side chops, and drinks are freshly stocked and available every day.</p>
+            </div>
+            <div class="rounded-2xl border border-neutral-200/80 bg-brand-cream p-6">
+              <h3 class="font-heading text-lg font-bold">Simple WhatsApp Checkout</h3>
+              <p class="mt-2 text-sm text-neutral-700">Add multiple items to your cart and send your complete order straight to our WhatsApp.</p>
+            </div>
+            <div class="rounded-2xl border border-neutral-200/80 bg-brand-cream p-6">
+              <h3 class="font-heading text-lg font-bold">Ibadan-Wide Delivery</h3>
+              <p class="mt-2 text-sm text-neutral-700">In-house delivery across Ibadan. Share your address on WhatsApp for quick fee confirmation.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Banner -->
+      <section class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+        <div class="flex flex-col items-start justify-between gap-6 rounded-3xl bg-brand-green px-6 py-10 text-white sm:px-10 md:flex-row md:items-center">
+          <div class="max-w-xl space-y-2">
+            <div class="text-xs font-bold uppercase tracking-wider text-brand-orange">Direct &amp; Convenient</div>
+            <h2 class="font-heading text-2xl font-extrabold sm:text-3xl">Ready to order food &amp; drinks in Ibadan?</h2>
+            <p class="text-sm text-white/85 sm:text-base">Pick your meals and drinks in our shop, or message Tallyfoods directly on WhatsApp.</p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="#" class="rounded-xl bg-brand-orange px-5 py-3 text-sm font-bold text-neutral-900">Start Shopping</a>
+            <a href="#" class="rounded-xl border border-white/30 bg-white/10 px-5 py-3 text-sm font-bold text-white">WhatsApp Us</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-green text-white">
+      <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-4 py-6 text-xs text-white/80 sm:flex-row sm:px-6">
+        <p>© 2026 Tallyfoods — Ibadan, Oyo State, Nigeria.</p>
+        <p>Good Food. Great Mood.</p>
+      </div>
+    </footer>
+
+    <script>
+      const card = (name, sub, desc, price, icon, image) => `
+        <article class="flex flex-col overflow-hidden rounded-2xl border border-neutral-200/80 bg-white">
+          <div class="relative h-44 overflow-hidden bg-brand-cream">
+            <img
+              src="tallyfoods-homepage-assets/${image}"
+              alt="${name}"
+              loading="lazy"
+              class="h-full w-full object-cover"
+              onerror="this.style.display='none'; this.parentElement.classList.add('image-fallback');"
+            />
+            <span class="absolute left-3 top-3 rounded-full bg-white/95 px-2.5 py-1 text-xs font-semibold text-brand-green shadow-sm">${sub}</span>
+          </div>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-bold text-neutral-900">${name}</h3>
+            <p class="mt-1 mb-4 flex-1 text-sm text-neutral-600">${desc}</p>
+            <div class="flex items-center justify-between border-t border-neutral-100 pt-3">
+              <span class="font-heading text-lg font-extrabold text-brand-green">₦${price.toLocaleString()}</span>
+              <button class="rounded-xl bg-brand-green px-3.5 py-2 text-sm font-semibold text-white hover:bg-brand-green-dark">+ Add</button>
+            </div>
+          </div>
+        </article>`;
+
+      document.getElementById('featured-grid').innerHTML = [
+        card('Eba Combo', 'Swallow', 'Smooth garri swallow served with rich soup and tender protein.', 3500, '🍲', 'amala.png'),
+        card('Amala Combo', 'Swallow', 'Authentic Ibadan-style hot amala with gbegiri, ewedu & stew.', 4000, '🍲', 'amala.png'),
+        card('Small Chops', 'Side Chops', 'Puff-puff, samosa, spring rolls, and spicy peppered bites.', 3000, '🥟', 'small-chops.jpg'),
+        card('Fried Rice & Pepper Chicken', 'Breakfast', 'Aromatic fried rice served with juicy peppered chicken.', 4500, '🍛', 'rice.jpg'),
+      ].join('');
+
+      document.getElementById('food-grid').innerHTML = [
+        card('Eba Combo', 'Swallow', 'Smooth garri swallow served with rich soup and tender protein.', 3500, '🍲', 'amala.png'),
+        card('Iyan Combo', 'Swallow', 'Soft, fluffy pounded yam combo with hearty traditional soup.', 4500, '🍲', 'amala.png'),
+        card('Fufu Combo', 'Swallow', 'Silky cassava fufu combo served hot with assorted protein.', 3500, '🍲', 'amala.png'),
+        card('Amala Combo', 'Swallow', 'Authentic Ibadan-style hot amala with gbegiri, ewedu & stew.', 4000, '🍲', 'amala.png'),
+      ].join('');
+
+      document.getElementById('drinks-grid').innerHTML = [
+        card('Pepsi', 'Carbonated Drinks', 'Chilled PET bottle of refreshing Pepsi cola.', 600, '🥤', 'soft-drinks.jpg'),
+        card('Coca-Cola', 'Carbonated Drinks', 'Ice-cold classic Coca-Cola bottle to pair with any meal.', 600, '🥤', 'soft-drinks.jpg'),
+        card('Sprite', 'Carbonated Drinks', 'Crisp, chilled lemon-lime Sprite refreshment.', 600, '🥤', 'soft-drinks.jpg'),
+        card('Habib Yoghurt', 'Yoghurt Drinks', 'Creamy, chilled Habib yoghurt drink for smooth refreshment.', 1500, '🥛', 'yoghurt.jpg'),
+      ].join('');
+    </script>
+  </body>
+</html>
